@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "ScheduleSnap",
+    "slug": "schedulesnap",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "ios": {
+      "bundleIdentifier": "com.kinksta54.schedulesnap",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Choose a photo for your schedule wallpaper.",
+        "NSPhotoLibraryAddUsageDescription": "Save your schedule wallpaper to Photos."
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose a photo for your wallpaper."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Access your photos.",
+          "savePhotosPermission": "Save your schedule wallpaper."
+        }
+      ]
+    ]
+  }
+}
